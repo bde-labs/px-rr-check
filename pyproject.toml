@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "px-rr-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved PX line for a 16-bit preference and two absolute domain names."
+keywords = ["dns", "px", "mixer", "x400", "domain-name", "rfc2163", "presentation"]
+dependencies = []
+
+[project.scripts]
+px-rr-check = "px_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/px-rr-check"
+Issues = "https://github.com/bde-labs/px-rr-check/issues"
+
+[tool.setuptools]
+packages = ["px_rr_check"]
